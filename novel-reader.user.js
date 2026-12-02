@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         小說連續閱讀器（8novel / gogowell）
 // @namespace    local.novel-reader
-// @version      1.2.0
+// @version      1.2.1
 // @homepageURL  https://github.com/morrisonye/novel-reader-userscript
 // @updateURL    https://raw.githubusercontent.com/morrisonye/novel-reader-userscript/main/novel-reader.user.js
 // @downloadURL  https://raw.githubusercontent.com/morrisonye/novel-reader-userscript/main/novel-reader.user.js
@@ -138,7 +138,7 @@
     font-family: "PingFang TC","Noto Serif TC","Microsoft JhengHei",serif; min-height: 100vh; }
   #nr-root[data-theme=light] { --nr-bg:#fbfaf7; --nr-fg:#222; --nr-sub:#888; --nr-bar:#fff; --nr-line:#e6e2da; }
   #nr-root[data-theme=sepia] { --nr-bg:#f4ecd8; --nr-fg:#3b2f1e; --nr-sub:#8a7a5c; --nr-bar:#efe4c8; --nr-line:#ddcfae; }
-  #nr-root[data-theme=dark]  { --nr-bg:#16181b; --nr-fg:#c9c6bf; --nr-sub:#777; --nr-bar:#1f2226; --nr-line:#2c3035; }
+  #nr-root[data-theme=dark]  { --nr-bg:#2b2926; --nr-fg:#bfb6a6; --nr-sub:#8c8476; --nr-bar:#33312d; --nr-line:#45423c; }
   #nr-bar { position: sticky; top: 0; z-index: 10; display: flex; gap: 6px; align-items: center;
     padding: 6px 12px; background: var(--nr-bar); border-bottom: 1px solid var(--nr-line); font-size: 14px; }
   #nr-bar .t { flex: 1; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-weight: 600; }
